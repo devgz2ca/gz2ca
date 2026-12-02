@@ -33,7 +33,7 @@
         <!-- Auth Section Desktop -->
         <div class="hidden sm:flex items-center gap-4">
           <template v-if="isLoggedIn">
-            <LinkButton to="/profile" variant="text-primary" class="!px-3 !text-gray-700">
+            <LinkButton to="/profile" variant="text-primary" class="!px-3 !text-gray-700 whitespace-nowrap">
               {{ userName }}
             </LinkButton>
             <div class="w-px h-6 bg-gray-200"></div>
